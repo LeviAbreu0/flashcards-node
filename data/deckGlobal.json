@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "frente": "Iron",
+    "verso": "Ferro"
+  },
+  {
+    "id": 2,
+    "frente": "Field",
+    "verso": "Campo"
+  },
+  {
+    "id": 3,
+    "frente": "Work",
+    "verso": "Trabalho"
+  },
+  {
+    "id": 4,
+    "frente": "Write",
+    "verso": "Escrever"
+  },
+  {
+    "id": 5,
+    "frente": "Dash",
+    "verso": "Traço"
+  },
+  {
+    "id": 6,
+    "frente": "Plus",
+    "verso": "Mais"
+  },
+  {
+    "id": 7,
+    "frente": "Minus",
+    "verso": "Menos"
+  },
+  {
+    "id": 8,
+    "frente": "Why",
+    "verso": "Por quê"
+  },
+  {
+    "id": 9,
+    "frente": "Bad",
+    "verso": "Ruim"
+  },
+  {
+    "id": 10,
+    "frente": "Good",
+    "verso": "Bom"
+  },
+  {
+    "id": 11,
+    "frente": "Nice",
+    "verso": "Legal"
+  },
+  {
+    "id": 12,
+    "frente": "Great",
+    "verso": "Ótimo"
+  }
+]
